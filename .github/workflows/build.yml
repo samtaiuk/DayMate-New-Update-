@@ -8,7 +8,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: unzip -o "$(ls *.zip | head -n 1)" -d project
+      - run: unzip -o .github/workflows/app.zip -d project
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
